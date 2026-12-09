@@ -1,0 +1,11 @@
+target/
+*.bin
+*.h5
+*.msgpack
+*.pt
+*.pdparams
+*.safetensors
+*.npz
+.env
+.env.*
+*.pem
